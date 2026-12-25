@@ -1,0 +1,15 @@
+{
+  "id": "shape-0afa5bb5d5f17879",
+  "label": "sleep",
+  "fork": "0afa5bb5d5f17879",
+  "windows": [
+    {
+      "name": "sleep",
+      "panes": [
+        {
+          "cmd": "sleep"
+        }
+      ]
+    }
+  ]
+}

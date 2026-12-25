@@ -32,10 +32,10 @@
       ]
     },
     {
-      "name": "opencode",
+      "name": "omp",
       "panes": [
         {
-          "cmd": "opencode"
+          "cmd": "omp"
         }
       ]
     }

@@ -83,6 +83,7 @@ microsoft-edge
 microsoft-edge-headless
 net.imput.helium
 notion
+google-chrome-for-testing-headless
 
 # Development cache
 ag
@@ -123,6 +124,8 @@ LM Studio
 how
 manicode
 Claude
+ai.opencode.desktop
+antigravity
 
 # Misc
 .backup
@@ -152,3 +155,4 @@ dms
 gobroom
 shell-custom
 systemd/user
+*.pake*

@@ -21,11 +21,11 @@
   "appDrawerSectionViewModes": {
     "apps": "list"
   },
-  "dankLauncherV2Size": "compact",
+  "dankLauncherV2Size": "medium",
   "dankLauncherV2BorderEnabled": true,
   "dankLauncherV2UnloadOnClose": true,
   "useAutoLocation": true,
-  "networkPreference": "ethernet",
+  "networkPreference": "auto",
   "cursorSettings": {
     "theme": "System Default",
     "size": 24,
@@ -44,9 +44,9 @@
   },
   "fontFamily": "Iosevka Sans",
   "monoFontFamily": "Iosevka Serif",
-  "fontWeight": 800,
+  "fontWeight": 900,
   "fontScale": 1.35,
-  "textRenderType": 1,
+  "textRenderType": 0,
   "textRenderQuality": 4,
   "notepadShowLineNumbers": true,
   "batteryNotifyLow": true,
@@ -126,16 +126,14 @@
           "showWorkspaceIndex": false,
           "showOccupiedWorkspacesOnly": false,
           "showSpecialWorkspaces": true,
-          "workspaceFocusedBorderThickness": 2
-        },
-        {
-          "id": "bongoCat",
-          "enabled": true
+          "workspaceFocusedBorderThickness": 2,
+          "overflowMode": "bar",
+          "reverseScrolling": false
         },
         {
           "id": "focusedWindow",
           "enabled": true,
-          "focusedWindowCompactMode": true
+          "focusedWindowShowAppName": false
         }
       ],
       "centerWidgets": [
@@ -144,33 +142,50 @@
           "enabled": true
         },
         {
-          "id": "music",
-          "enabled": true
-        },
-        {
           "id": "clock",
           "enabled": true
         },
         {
-          "id": "weather",
-          "enabled": true
+          "id": "music",
+          "enabled": true,
+          "mediaSmoothLyrics": true,
+          "audioScrollMode": "volume"
         }
       ],
       "rightWidgets": [
+        {
+          "id": "bongoCat",
+          "enabled": true
+        },
         {
           "id": "systemTray",
           "enabled": true
         },
         {
-          "id": "cpuUsage",
+          "id": "sysmon",
           "enabled": true,
-          "minimumWidth": false
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ]
+            }
+          ]
         },
         {
-          "id": "memUsage",
+          "id": "sysmon",
           "enabled": true,
-          "minimumWidth": false,
-          "showSwap": false
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "memory",
+              "vals": [
+                "used"
+              ]
+            }
+          ]
         },
         {
           "id": "notificationButton",
@@ -192,7 +207,7 @@
       "spacing": 0,
       "innerPadding": 4,
       "bottomGap": 2,
-      "transparency": 0.9,
+      "transparency": 1,
       "widgetTransparency": 1,
       "squareCorners": false,
       "noBackground": false,
@@ -229,7 +244,7 @@
       "shadowCustomColor": "#000000",
       "clickThrough": false,
       "attachToScreenEdge": false,
-      "batteryColorMode": "theme",
+      "batteryColorMode": "lowcharging",
       "hoverPopouts": false,
       "followInterfaceStyle": false,
       "widgetFollowInterfaceStyle": true,
@@ -268,7 +283,7 @@
         {
           "id": "focusedWindow",
           "enabled": true,
-          "focusedWindowCompactMode": true
+          "focusedWindowShowAppName": false
         }
       ],
       "centerWidgets": [
@@ -295,15 +310,30 @@
           "enabled": true
         },
         {
-          "id": "cpuUsage",
+          "id": "sysmon",
           "enabled": true,
-          "minimumWidth": false
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ]
+            }
+          ]
         },
         {
-          "id": "memUsage",
+          "id": "sysmon",
           "enabled": true,
-          "minimumWidth": false,
-          "showSwap": false
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "memory",
+              "vals": [
+                "used"
+              ]
+            }
+          ]
         },
         {
           "id": "notificationButton",
@@ -362,7 +392,7 @@
       "shadowCustomColor": "#000000",
       "clickThrough": false,
       "attachToScreenEdge": false,
-      "batteryColorMode": "theme",
+      "batteryColorMode": "lowcharging",
       "hoverPopouts": false,
       "followInterfaceStyle": false,
       "widgetFollowInterfaceStyle": true,
@@ -399,7 +429,7 @@
   "frameLauncherArcExtender": true,
   "barInsetPaddingSyncAll": true,
   "frameBarInsetPadding": 16,
-  "configVersion": 42,
+  "configVersion": 52,
   "radiusStrength": 38,
   "dockConfigs": [
     {
@@ -416,9 +446,10 @@
       "taskbarAlign": "center",
       "widgetExpansion": "popout",
       "iconSize": 40,
-      "spacing": 4,
-      "itemSpacing": 4,
+      "spacing": 10,
+      "itemSpacing": 10,
       "margin": 0,
+      "notch": false,
       "bottomGap": 0,
       "transparency": 1,
       "followInterfaceStyle": false,
@@ -426,10 +457,12 @@
       "smartAutoHide": false,
       "useOverlayLayer": false,
       "editOnRightClick": false,
+      "showEditWidgetsInContextMenu": true,
       "showOnFullscreen": false,
       "openOnOverview": false,
       "groupByApp": false,
       "separatePinnedAndRunningApps": false,
+      "showRunningApps": true,
       "restoreSpecialWorkspaceOnClick": false,
       "isolateDisplays": false,
       "indicatorStyle": "line",
@@ -474,16 +507,39 @@
       ]
     }
   ],
-  "modalAnimationDuration": 500,
   "dmsWindowsFloatingSeeded": [
     "hyprland"
   ],
   "blurBorderEnabled": true,
   "blurLayerOutlineOpacity": 0,
-  "workspaceNameIcons": {},
+  "workspaceNameIcons": {
+    "browser": {
+      "type": "icon",
+      "value": "wifi"
+    },
+    "debug": {
+      "type": "icon",
+      "value": "bug_report"
+    },
+    "chat": {
+      "type": "icon",
+      "value": "forum"
+    },
+    "special": {
+      "type": "icon",
+      "value": "dashboard"
+    },
+    "note": {
+      "type": "icon",
+      "value": "keyboard"
+    },
+    "music": {
+      "type": "icon",
+      "value": "music_note"
+    }
+  },
   "frameRounding": 23,
-  "springBounce": 1,
-  "animationDuration": 500,
+  "springBounce": 2,
   "useFahrenheit": false,
   "foregroundLayerTransparency": 1,
   "blurForegroundLayers": false,
@@ -856,5 +912,27 @@
   ],
   "interfaceStyle": "expressive",
   "density": "spacious",
-  "osdPosition": 4
+  "osdPosition": 4,
+  "dankLauncherV2IncludeFilesInAll": false,
+  "weatherProviders": [
+    {
+      "id": "openmeteo",
+      "enabled": true
+    },
+    {
+      "id": "metno",
+      "enabled": true
+    }
+  ],
+  "dashOptions": {
+    "media": {
+      "cardBackgrounds": true,
+      "animatedArt": true,
+      "artStyle": "disc"
+    }
+  },
+  "frameLauncherEmergeSide": "bottom",
+  "hyprlandLayoutRadiusOverride": -1,
+  "controlCenterColumns": 8,
+  "motionDuration": 3
 }

@@ -1,0 +1,27 @@
+{
+  "id": "shape-ef9a30d3bdd4a8dc",
+  "label": "sleep+test+sh",
+  "fork": "ef9a30d3bdd4a8dc",
+  "windows": [
+    {
+      "name": "sleep",
+      "panes": [
+        {
+          "cmd": "sleep"
+        }
+      ]
+    },
+    {
+      "name": "test",
+      "panes": [
+        {}
+      ]
+    },
+    {
+      "name": "shell",
+      "panes": [
+        {}
+      ]
+    }
+  ]
+}

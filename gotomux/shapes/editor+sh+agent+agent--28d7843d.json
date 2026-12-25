@@ -1,0 +1,37 @@
+{
+  "id": "shape-7349b79228d7843d",
+  "label": "editor+sh+agent+agent",
+  "fork": "5f7296c14e93c806",
+  "windows": [
+    {
+      "name": "editor",
+      "panes": [
+        {
+          "cmd": "nvim"
+        }
+      ]
+    },
+    {
+      "name": "shell",
+      "panes": [
+        {}
+      ]
+    },
+    {
+      "name": "omp",
+      "panes": [
+        {
+          "cmd": "omp"
+        }
+      ]
+    },
+    {
+      "name": "codex",
+      "panes": [
+        {
+          "cmd": "codex"
+        }
+      ]
+    }
+  ]
+}

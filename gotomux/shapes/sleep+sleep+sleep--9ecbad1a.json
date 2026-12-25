@@ -1,0 +1,31 @@
+{
+  "id": "shape-3a5be5ca9ecbad1a",
+  "label": "sleep+sleep+sleep",
+  "fork": "3a5be5ca9ecbad1a",
+  "windows": [
+    {
+      "name": "sleep",
+      "panes": [
+        {
+          "cmd": "sleep"
+        }
+      ]
+    },
+    {
+      "name": "sleep",
+      "panes": [
+        {
+          "cmd": "sleep"
+        }
+      ]
+    },
+    {
+      "name": "sleep",
+      "panes": [
+        {
+          "cmd": "sleep"
+        }
+      ]
+    }
+  ]
+}

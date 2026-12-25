@@ -1,0 +1,37 @@
+{
+  "id": "shape-c9065a357238ae24",
+  "label": "editor+sh+agent+files",
+  "fork": "c9065a357238ae24",
+  "windows": [
+    {
+      "name": "editor",
+      "panes": [
+        {
+          "cmd": "nvim"
+        }
+      ]
+    },
+    {
+      "name": "shell",
+      "panes": [
+        {}
+      ]
+    },
+    {
+      "name": "codex",
+      "panes": [
+        {
+          "cmd": "codex"
+        }
+      ]
+    },
+    {
+      "name": "files",
+      "panes": [
+        {
+          "cmd": "yazi"
+        }
+      ]
+    }
+  ]
+}

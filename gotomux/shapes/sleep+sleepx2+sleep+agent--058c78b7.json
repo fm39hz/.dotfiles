@@ -1,0 +1,43 @@
+{
+  "id": "shape-32c78c08058c78b7",
+  "label": "sleep+sleepx2+sleep+agent",
+  "fork": "07ba1d9f53d28170",
+  "windows": [
+    {
+      "name": "sleep",
+      "panes": [
+        {
+          "cmd": "sleep"
+        }
+      ]
+    },
+    {
+      "name": "sleep",
+      "split": "tiled",
+      "panes": [
+        {
+          "cmd": "sleep"
+        },
+        {
+          "cmd": "sleep"
+        }
+      ]
+    },
+    {
+      "name": "sleep",
+      "panes": [
+        {
+          "cmd": "sleep"
+        }
+      ]
+    },
+    {
+      "name": "omp",
+      "panes": [
+        {
+          "cmd": "omp"
+        }
+      ]
+    }
+  ]
+}

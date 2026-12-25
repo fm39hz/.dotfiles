@@ -1,0 +1,37 @@
+{
+  "id": "shape-78474cb5c7307c72",
+  "label": "editor+files+agent+sh",
+  "fork": "b9e28b68a0062cf5",
+  "windows": [
+    {
+      "name": "editor",
+      "panes": [
+        {
+          "cmd": "nvim"
+        }
+      ]
+    },
+    {
+      "name": "files",
+      "panes": [
+        {
+          "cmd": "yazi"
+        }
+      ]
+    },
+    {
+      "name": "claude",
+      "panes": [
+        {
+          "cmd": "claude"
+        }
+      ]
+    },
+    {
+      "name": "shell",
+      "panes": [
+        {}
+      ]
+    }
+  ]
+}

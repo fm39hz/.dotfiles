@@ -1,7 +1,7 @@
 {
-  "id": "shape-efc46ffec0113eb7",
-  "label": "editor+makex4+files+omp",
-  "fork": "b645f6c6d4f9e551",
+  "id": "shape-9aec3c6cd01ff8c9",
+  "label": "editor+makex3+files",
+  "fork": "2d83c0eb50397c59",
   "windows": [
     {
       "name": "editor",
@@ -17,7 +17,6 @@
       "panes": [
         {},
         {},
-        {},
         {
           "cmd": "make"
         }
@@ -28,14 +27,6 @@
       "panes": [
         {
           "cmd": "yazi"
-        }
-      ]
-    },
-    {
-      "name": "omp",
-      "panes": [
-        {
-          "cmd": "omp"
         }
       ]
     }

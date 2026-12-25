@@ -1,0 +1,38 @@
+{
+  "$schema": "https://opencode.ai/v2/cli.json",
+  "theme": {
+    "name": "everforest",
+    "mode": "dark"
+  },
+  "keybinds": {
+    "leader": "ctrl+alt",
+    "app.exit": "ctrl+c,<leader>q",
+    "command.palette.show": "ctrl+:",
+    "session.page.up": "ctrl+u,ctrl+alt+b,pageup",
+    "session.page.down": "ctrl+d,ctrl+alt+f,pagedown"
+  },
+  "plugins": [
+    "vimcode@git+https://github.com/oribarilan/vimcode.git#v0.18.0"
+  ],
+  "scroll": {
+    "speed": 3,
+    "acceleration": true
+  },
+  "diffs": {
+    "wrap": "word"
+  },
+  "session": {
+    "sidebar": "hide",
+    "scrollbar": false,
+    "thinking": "show",
+    "image_preview": false
+  },
+  "animations": true,
+  "tabs": {
+    "layout": "horizontal",
+    "indicators": "status"
+  },
+  "prompt": {
+    "image_preview": true
+  }
+}

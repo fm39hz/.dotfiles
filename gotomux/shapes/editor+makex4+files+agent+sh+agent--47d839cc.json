@@ -1,7 +1,7 @@
 {
-  "id": "shape-e46991765b64ce95",
-  "label": "editor+makex4+files+agent/omp+sudo",
-  "fork": "7a66329fa1b15d17",
+  "id": "shape-c5c2134e47d839cc",
+  "label": "editor+makex4+files+agent+sh+agent",
+  "fork": "632cdc891b3ee0f0",
   "windows": [
     {
       "name": "editor",
@@ -33,21 +33,23 @@
     },
     {
       "name": "opencode",
-      "split": "even-vertical",
       "panes": [
         {
           "cmd": "opencode"
-        },
-        {
-          "cmd": "omp"
         }
       ]
     },
     {
-      "name": "sudo",
+      "name": "shell",
+      "panes": [
+        {}
+      ]
+    },
+    {
+      "name": "omp",
       "panes": [
         {
-          "cmd": "sudo"
+          "cmd": "omp"
         }
       ]
     }

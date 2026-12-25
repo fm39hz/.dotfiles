@@ -1,7 +1,7 @@
 {
-  "id": "shape-316d045f77f7cc1c",
-  "label": "editor+t3+files+omp",
-  "fork": "8212e203ae5fff95",
+  "id": "shape-334ed46b0309c9e4",
+  "label": "editor+makex4+files+agentx2+sh",
+  "fork": "fcce2de40aefb016",
   "windows": [
     {
       "name": "editor",
@@ -12,12 +12,15 @@
       ]
     },
     {
-      "name": "shell",
+      "name": "make",
       "split": "tiled",
       "panes": [
         {},
         {},
-        {}
+        {},
+        {
+          "cmd": "make"
+        }
       ]
     },
     {
@@ -29,11 +32,21 @@
       ]
     },
     {
-      "name": "omp",
+      "name": "opencode",
+      "split": "even-horizontal",
       "panes": [
+        {
+          "cmd": "opencode"
+        },
         {
           "cmd": "omp"
         }
+      ]
+    },
+    {
+      "name": "shell",
+      "panes": [
+        {}
       ]
     }
   ]

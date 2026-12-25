@@ -1,7 +1,7 @@
 {
-  "id": "shape-8cd7ecf72626889f",
-  "label": "editor+bun+omp",
-  "fork": "8cd7ecf72626889f",
+  "id": "shape-ae397f427286c9d5",
+  "label": "editor+agent+sh",
+  "fork": "ae397f427286c9d5",
   "windows": [
     {
       "name": "editor",
@@ -12,19 +12,17 @@
       ]
     },
     {
-      "name": "bun",
+      "name": "codex",
       "panes": [
         {
-          "cmd": "bun"
+          "cmd": "codex"
         }
       ]
     },
     {
-      "name": "omp",
+      "name": "shell",
       "panes": [
-        {
-          "cmd": "omp"
-        }
+        {}
       ]
     }
   ]

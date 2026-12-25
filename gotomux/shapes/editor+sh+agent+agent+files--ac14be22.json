@@ -1,0 +1,45 @@
+{
+  "id": "shape-fc5c2aa5ac14be22",
+  "label": "editor+sh+agent+agent+files",
+  "fork": "6a119f6a8fbbe069",
+  "windows": [
+    {
+      "name": "editor",
+      "panes": [
+        {
+          "cmd": "nvim"
+        }
+      ]
+    },
+    {
+      "name": "shell",
+      "panes": [
+        {}
+      ]
+    },
+    {
+      "name": "omp",
+      "panes": [
+        {
+          "cmd": "omp"
+        }
+      ]
+    },
+    {
+      "name": "codex",
+      "panes": [
+        {
+          "cmd": "codex"
+        }
+      ]
+    },
+    {
+      "name": "files",
+      "panes": [
+        {
+          "cmd": "yazi"
+        }
+      ]
+    }
+  ]
+}

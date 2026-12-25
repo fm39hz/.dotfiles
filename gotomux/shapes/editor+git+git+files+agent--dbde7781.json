@@ -1,0 +1,47 @@
+{
+  "id": "shape-286ae168dbde7781",
+  "label": "editor+git+git+files+agent",
+  "fork": "286ae168dbde7781",
+  "windows": [
+    {
+      "name": "editor",
+      "panes": [
+        {
+          "cmd": "nvim"
+        }
+      ]
+    },
+    {
+      "name": "git",
+      "panes": [
+        {
+          "cmd": "git"
+        }
+      ]
+    },
+    {
+      "name": "git",
+      "panes": [
+        {
+          "cmd": "git"
+        }
+      ]
+    },
+    {
+      "name": "files",
+      "panes": [
+        {
+          "cmd": "yazi"
+        }
+      ]
+    },
+    {
+      "name": "codex",
+      "panes": [
+        {
+          "cmd": "codex"
+        }
+      ]
+    }
+  ]
+}

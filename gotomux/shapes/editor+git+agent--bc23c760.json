@@ -1,7 +1,7 @@
 {
-  "id": "shape-9bd1cef5dd751e38",
-  "label": "editor+sh+omp",
-  "fork": "9bd1cef5dd751e38",
+  "id": "shape-30186921bc23c760",
+  "label": "editor+git+agent",
+  "fork": "30186921bc23c760",
   "windows": [
     {
       "name": "editor",
@@ -12,16 +12,18 @@
       ]
     },
     {
-      "name": "shell",
+      "name": "git",
       "panes": [
-        {}
+        {
+          "cmd": "git"
+        }
       ]
     },
     {
-      "name": "omp",
+      "name": "codex",
       "panes": [
         {
-          "cmd": "omp"
+          "cmd": "codex"
         }
       ]
     }

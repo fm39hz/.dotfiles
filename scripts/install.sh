@@ -69,8 +69,11 @@ paru -S --needed --noconfirm \
     docker \
     docker-buildx \
     docker-compose \
+    dotnet-runtime-10.0 \
     dotnet-sdk \
+    dotnet-sdk-10.0 \
     dotnet-sdk-8.0 \
+    dotnet-targeting-pack-10.0 \
     dux-shell \
     earlyoom \
     easyeffects \
@@ -165,6 +168,7 @@ paru -S --needed --noconfirm \
     laigter \
     lazydocker \
     lazygit \
+    lean-bin \
     libfaketime \
     libinput \
     libinput-tools \
@@ -230,7 +234,8 @@ paru -S --needed --noconfirm \
     onlyoffice-bin \
     openai-codex \
     openapi-tui \
-    opencode-beta \
+    opencode \
+    opencode-desktop \
     openresolv \
     openvpn \
     openvpn3-git \
@@ -246,6 +251,7 @@ paru -S --needed --noconfirm \
     pipewire-pulse \
     plantuml \
     plocate \
+    pnpm \
     podman \
     power-profiles-daemon \
     powerpill \
@@ -289,6 +295,7 @@ paru -S --needed --noconfirm \
     sqlit \
     starship \
     steam \
+    streamtube \
     superfile \
     syntax-highlighting \
     tablepro \

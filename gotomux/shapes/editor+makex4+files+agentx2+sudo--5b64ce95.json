@@ -1,7 +1,7 @@
 {
-  "id": "shape-7de930572ff2442c",
-  "label": "editor+bun/make+files+agent+omp",
-  "fork": "8394b0d4122aba9c",
+  "id": "shape-e46991765b64ce95",
+  "label": "editor+makex4+files+agentx2+sudo",
+  "fork": "e9bd0643a4897d43",
   "windows": [
     {
       "name": "editor",
@@ -12,12 +12,10 @@
       ]
     },
     {
-      "name": "bun",
+      "name": "make",
       "split": "tiled",
       "panes": [
-        {
-          "cmd": "bun"
-        },
+        {},
         {},
         {},
         {
@@ -35,17 +33,21 @@
     },
     {
       "name": "opencode",
+      "split": "even-vertical",
       "panes": [
         {
           "cmd": "opencode"
+        },
+        {
+          "cmd": "omp"
         }
       ]
     },
     {
-      "name": "omp",
+      "name": "sudo",
       "panes": [
         {
-          "cmd": "omp"
+          "cmd": "sudo"
         }
       ]
     }

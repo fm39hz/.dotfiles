@@ -32,10 +32,10 @@
       ]
     },
     {
-      "name": "codex",
+      "name": "claude",
       "panes": [
         {
-          "cmd": "codex"
+          "cmd": "claude"
         }
       ]
     }

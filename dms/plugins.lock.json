@@ -3,7 +3,7 @@
   "plugins": {
     "audioSwitcher": {
       "repo": "https://github.com/CD-Z/dms-plugins",
-      "commit": "c510ed4f29c5128512130051100e5c86464c95a6"
+      "commit": "368ad257fe20dfcb852fe77e1a82328ab215e49d"
     },
     "bongoCat": {
       "repo": "https://github.com/hthienloc/dms-bongo-cat",
@@ -11,7 +11,7 @@
     },
     "calculator": {
       "repo": "https://github.com/rochacbruno/DankCalculator",
-      "commit": "73073d051d08254633f28f89d2609344c8289813"
+      "commit": "a27b80ad8c3dd42da11af83461674fb362817515"
     },
     "converter": {
       "repo": "https://github.com/viewerofall-labs/weather-viewer",
@@ -21,21 +21,21 @@
     "dankBatteryAlerts": {
       "repo": "https://github.com/AvengeMedia/dms-plugins",
       "path": "DankBatteryAlerts",
-      "commit": "9e2752586d79a6509b93c00c6fa4be0334ae4755"
+      "commit": "7a964dad725964550734e43dbbcf88c72829d847"
     },
     "dankKDEConnect": {
       "repo": "https://github.com/AvengeMedia/dms-plugins",
       "path": "DankKDEConnect",
-      "commit": "9e2752586d79a6509b93c00c6fa4be0334ae4755"
+      "commit": "7a964dad725964550734e43dbbcf88c72829d847"
     },
     "dankLauncherKeys": {
       "repo": "https://github.com/AvengeMedia/dms-plugins",
       "path": "DankLauncherKeys",
-      "commit": "9e2752586d79a6509b93c00c6fa4be0334ae4755"
+      "commit": "7a964dad725964550734e43dbbcf88c72829d847"
     },
     "developerUtilities": {
       "repo": "https://github.com/xxyangyoulin/dms-plugin-developer-utilities",
-      "commit": "51143ca6a2df83959abfa1ea20643eae8b202992"
+      "commit": "b115dcbbe0d82c80190f4fcc255a935e33889f4a"
     },
     "displayOutput": {
       "repo": "https://github.com/xyzsteven/dms-displayoutput",
@@ -51,7 +51,7 @@
     },
     "screenRecorder": {
       "repo": "https://github.com/arqueon/dms-screen-recorder",
-      "commit": "40364a8530f4364e2fd6b0eb8802d5fe4f241b8f"
+      "commit": "798d3702fdc5bb8ed2a10b258d198ea5d41fbcce"
     }
   }
 }

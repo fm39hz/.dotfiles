@@ -1,0 +1,30 @@
+{
+  "id": "shape-e1d73017fb68a7e8",
+  "label": "sleep+sleepx3",
+  "fork": "17c0fcde338dc35f",
+  "windows": [
+    {
+      "name": "sleep",
+      "panes": [
+        {
+          "cmd": "sleep"
+        }
+      ]
+    },
+    {
+      "name": "sleep",
+      "split": "tiled",
+      "panes": [
+        {
+          "cmd": "sleep"
+        },
+        {
+          "cmd": "sleep"
+        },
+        {
+          "cmd": "sleep"
+        }
+      ]
+    }
+  ]
+}
