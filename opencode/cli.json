@@ -12,7 +12,7 @@
     "session.page.down": "ctrl+d,ctrl+alt+f,pagedown"
   },
   "plugins": [
-    "vimcode@git+https://github.com/oribarilan/vimcode.git#v0.18.0"
+    "opencode-vim@latest"
   ],
   "scroll": {
     "speed": 3,

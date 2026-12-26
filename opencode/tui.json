@@ -1,7 +1,4 @@
 {
-  "plugin": [
-    "vimcode@git+https://github.com/oribarilan/vimcode.git#v0.18.0"
-  ],
   "keybinds": {
     "leader": "ctrl+alt",
     "command_list": "ctrl+:",

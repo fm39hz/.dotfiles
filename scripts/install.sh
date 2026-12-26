@@ -23,8 +23,10 @@ paru -S --needed --noconfirm \
     anydesk-bin \
     anytype-bin \
     aspnet-runtime \
+    aspnet-runtime-10.0 \
     aspnet-runtime-8.0 \
     aspnet-targeting-pack \
+    aspnet-targeting-pack-10.0 \
     atuin \
     aubio \
     aws-cli \
@@ -69,10 +71,12 @@ paru -S --needed --noconfirm \
     docker \
     docker-buildx \
     docker-compose \
+    dotnet-runtime \
     dotnet-runtime-10.0 \
     dotnet-sdk \
     dotnet-sdk-10.0 \
     dotnet-sdk-8.0 \
+    dotnet-targeting-pack \
     dotnet-targeting-pack-10.0 \
     dux-shell \
     earlyoom \
@@ -307,6 +311,13 @@ paru -S --needed --noconfirm \
     tesseract-data-kor \
     tesseract-data-lat \
     tesseract-data-spa \
+    texlive-basic \
+    texlive-binextra \
+    texlive-fontsrecommended \
+    texlive-langother \
+    texlive-latex \
+    texlive-latexrecommended \
+    texlive-mathscience \
     thunar \
     thunar-archive-plugin \
     thunar-media-tags-plugin \
@@ -371,6 +382,7 @@ paru -S --needed --noconfirm \
     yazi \
     yq \
     zalo \
+    zalux-r \
     zathura \
     zathura-pdf-mupdf \
     zbar \
